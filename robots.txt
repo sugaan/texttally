@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ksugaan.github.io/texttally/sitemap.xml
+Sitemap: https://sugaan.github.io/texttally/sitemap.xml

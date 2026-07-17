@@ -16,7 +16,7 @@ gh repo create texttally --public --source=. --push
 gh api repos/{owner}/texttally/pages -X POST -f 'source[branch]=main' -f 'source[path]=/'
 ```
 
-Base URL in meta tags assumes `ksugaan.github.io/texttally` — sed-replace if different.
+Base URL in meta tags assumes `sugaan.github.io/texttally` — sed-replace if different.
 
 ## How it makes money
 
